@@ -19,6 +19,7 @@ class ProductsController < ApplicationController
 
   private
 
+
     def shopify_session
       @session = ShopifyAPI::Auth::Session.new(
         shop: ENV['SHOPIFY_SHOP'],
